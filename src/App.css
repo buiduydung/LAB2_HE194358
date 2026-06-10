@@ -1,0 +1,178 @@
+:root {
+  --lv-brown: #4b2e1f;
+  --lv-dark-brown: #2b1a12;
+  --lv-gold: #c9a24d;
+  --lv-light-gold: #f3e3b5;
+  --lv-white: #fffaf2;
+  --lv-black: #111111;
+}
+
+body {
+  margin: 0;
+  background-color: var(--lv-white);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(
+    90deg,
+    var(--lv-black),
+    var(--lv-dark-brown)
+  ) !important;
+}
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  background-color: var(--lv-white);
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.brand-name {
+  color: var(--lv-gold);
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: var(--lv-white) !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--lv-gold) !important;
+}
+
+.banner-img {
+  height: 520px;
+  object-fit: cover;
+  filter: brightness(55%);
+}
+
+.banner-caption h1 {
+  color: var(--lv-gold);
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.banner-caption p {
+  color: var(--lv-white);
+  font-size: 20px;
+}
+
+.products-section {
+  background: linear-gradient(180deg, var(--lv-white), #ead8b7);
+}
+
+.section-subtitle {
+  color: var(--lv-gold);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  color: var(--lv-dark-brown);
+  font-size: 38px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.section-description {
+  color: #6b4a32;
+}
+
+.luxury-card {
+  border: 1px solid var(--lv-light-gold);
+  background-color: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(75, 46, 31, 0.15);
+  transition: 0.3s ease;
+}
+
+.luxury-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(75, 46, 31, 0.3);
+}
+
+.product-img-box {
+  background-color: #f5ead5;
+  padding: 12px;
+}
+
+.product-img {
+  height: 260px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.luxury-badge {
+  background-color: var(--lv-dark-brown) !important;
+  color: var(--lv-gold);
+  padding: 8px 14px;
+}
+
+.product-title {
+  color: var(--lv-dark-brown);
+  font-weight: 700;
+  min-height: 50px;
+}
+
+.product-price {
+  color: var(--lv-gold);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.btn-luxury {
+  background-color: var(--lv-dark-brown) !important;
+  border: 1px solid var(--lv-gold) !important;
+  color: var(--lv-gold) !important;
+  font-weight: 700;
+}
+
+.btn-luxury:hover {
+  background-color: var(--lv-gold) !important;
+  color: var(--lv-black) !important;
+}
+
+.btn-added {
+  background-color: #7b6a58 !important;
+  border: none !important;
+  color: white !important;
+  font-weight: 700;
+}
+
+footer {
+  background: linear-gradient(
+    90deg,
+    var(--lv-black),
+    var(--lv-dark-brown)
+  ) !important;
+  border-top: 3px solid var(--lv-gold);
+}
+
+footer h5 {
+  color: var(--lv-gold);
+  letter-spacing: 3px;
+}
+
+@media (max-width: 768px) {
+  .banner-img {
+    height: 360px;
+  }
+
+  .banner-caption h1 {
+    font-size: 30px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}
